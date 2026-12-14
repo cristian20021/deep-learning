@@ -81,7 +81,10 @@ python test_segmenter_classifier.py
 ```
 
 It prints the top predicted species and the fish length in pixels, and shows the original image, the mask and an overlay.
+### You can download the models trained by us and test directly
 
+#### [best_classifier.pth](https://drive.google.com/file/d/1cgj4TdbXfpJHQF_aGk368koAcgbW3l3A/view?usp=sharing) (put it in classifier/checkpoint),
+#### [best_segmentation.pth](https://drive.google.com/file/d/1D5tPvE_Y6-4oOwXoWko2FGlWymRNoNrS/view?usp=sharing) (put it in segmentation/checkpoint)
 ### Test the classifier separately
 ```
 cd classifier
