@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+classifier/checkpoint/*.safetensors
+classifier/checkpoint/retrained/
+segmentation/checkpoint/*.pth
+classifier/coins/train/
+classifier/coins/test/
+examples/*.jpg
+.venv/
