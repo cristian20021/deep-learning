@@ -96,5 +96,15 @@ cd classifier
 python test_segmenter.py
 ```
 
+### The datasets that were used (at least 1 class from each)
+
+#### https://www.kaggle.com/datasets/markdaniellampa/fish-dataset
+#### https://www.kaggle.com/datasets/crowww/a-large-scale-fish-dataset?resource=download
+#### https://www.kaggle.com/datasets/jorritvenema/affine
+#### https://universe.roboflow.com/stetler/fish-species-identification-4o4ae/dataset/9
+#### https://metadata.nmdc.no/metadata-api/landingpage/01d102345aef4639f063a13ea20cd3f3
+#### https://alzayats.github.io/DeepFish/
+#### https://huggingface.co/datasets/vapaau/autofish
+
 
 
