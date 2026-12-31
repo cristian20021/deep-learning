@@ -11,7 +11,7 @@ SAVE_PATH = "checkpoint/best_classifier.pth"
 PIC_SIZE = 224
 EPOCHS = 20
 BATCH_SIZE = 32
-DATA_AUGMENTATION = False
+DATA_AUGMENTATION = True
 MEAN = (0.485, 0.456, 0.406)
 STD = (0.229, 0.224, 0.225)
 
