@@ -96,7 +96,7 @@ optimizer = torch.optim.Adam(cnn.parameters(),lr = 0.001)
 
 train_loader,test_loader = load_data(data_augmentation=False)
 
-epochs = 5
+epochs = 20
 
 for epoch in range(epochs):
     running_loss = 0
